@@ -1,0 +1,20 @@
+{
+  "name": "bleak_retry_connector",
+  "package": "bleak-retry-connector",
+  "version": "1.0.0",
+  "title": "مكتبة bleak_retry_connector — مكتبة bleak_retry_connector للغة APL للغة APL",
+  "description": "مكتبة bleak_retry_connector للغة APL. كلمات عربية للغة APL تلف حزمة bleak_retry_connector.",
+  "entry": "bleak_retry_connector_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bleak-retry-connector"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bleak_retry_connector"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bleak_retry_connector"
+}
