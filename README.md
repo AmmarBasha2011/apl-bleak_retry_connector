@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة bleak_retry_connector للغة APL
 
 مكتبة bleak_retry_connector للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `bleak_retry_connector`.
